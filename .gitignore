@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+donnees/oulad/*.csv
+donnees/*.pkl
+donnees/*.npz
+donnees/terrain_export/*.csv
+plateforme/donnees/

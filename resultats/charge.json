@@ -1,0 +1,62 @@
+[
+ {
+  "cible": "plateforme",
+  "utilisateurs": 10,
+  "requetes": 180,
+  "req_s": 20,
+  "p50": 1.9,
+  "p95": 2.9,
+  "p99": 3.8,
+  "erreurs_5xx": 0
+ },
+ {
+  "cible": "plateforme",
+  "utilisateurs": 30,
+  "requetes": 547,
+  "req_s": 60.8,
+  "p50": 1.58,
+  "p95": 2.53,
+  "p99": 3.18,
+  "erreurs_5xx": 0
+ },
+ {
+  "cible": "plateforme",
+  "utilisateurs": 100,
+  "requetes": 1793,
+  "req_s": 199.2,
+  "p50": 1.15,
+  "p95": 2.44,
+  "p99": 4.26,
+  "erreurs_5xx": 0
+ },
+ {
+  "cible": "oulad",
+  "utilisateurs": 10,
+  "requetes": 173,
+  "req_s": 19.2,
+  "p50": 1.57,
+  "p95": 2.37,
+  "p99": 3.31,
+  "erreurs_5xx": 0
+ },
+ {
+  "cible": "oulad",
+  "utilisateurs": 30,
+  "requetes": 536,
+  "req_s": 59.6,
+  "p50": 1.09,
+  "p95": 2.14,
+  "p99": 2.83,
+  "erreurs_5xx": 0
+ },
+ {
+  "cible": "oulad",
+  "utilisateurs": 100,
+  "requetes": 1786,
+  "req_s": 198.4,
+  "p50": 0.95,
+  "p95": 2.33,
+  "p99": 3.97,
+  "erreurs_5xx": 0
+ }
+]

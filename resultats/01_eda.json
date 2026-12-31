@@ -1,0 +1,38 @@
+{
+ "inscriptions": 32593,
+ "etudiants": 28785,
+ "lignes_clics": 10655280,
+ "clics": 39605099,
+ "ressources": 6364,
+ "presentations": 22,
+ "U": 9657,
+ "I": 1649,
+ "lignes_2014J": 3619452,
+ "paires": 647080,
+ "sparsite": 0.9593654841349368,
+ "sparsite_modules": 0.7627108202223128,
+ "part20": 0.588883909253879,
+ "mediane_activite": 56.0,
+ "split": [
+  {
+   "bloc": "validation",
+   "interactions_avant": 456737,
+   "etudiants_evalues": 6394,
+   "positifs": 56841,
+   "positifs_par_etudiant": 8.889740381607757,
+   "items_froids": 388,
+   "part_positifs_froids": 0.12953677802994318,
+   "candidats_par_etudiant": 222.18126368470442
+  },
+  {
+   "bloc": "test",
+   "interactions_avant": 513578,
+   "etudiants_evalues": 5700,
+   "positifs": 39759,
+   "positifs_par_etudiant": 6.975263157894737,
+   "items_froids": 279,
+   "part_positifs_froids": 0.08264795392238235,
+   "candidats_par_etudiant": 205.47350877192983
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Déploiement Render (Blueprint). Le disque persistant demande une offre payante ; sans lui, les données sont perdues à chaque redémarrage.
+services:
+  - type: web
+    name: boussole-sie
+    runtime: docker
+    rootDir: plateforme
+    plan: starter
+    healthCheckPath: /sante
+    disk: {name: donnees, mountPath: /data, sizeGB: 1}
+    envVars:
+      - {key: MODE, value: terrain}
+      - {key: MOT_DE_PASSE_ADMIN, sync: false}
+      - {key: CODE_PROMO, sync: false}

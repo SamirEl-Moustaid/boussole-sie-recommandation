@@ -1,0 +1,402 @@
+{
+ "recsys": [
+  {
+   "q": "Que décrit la sparsité d'une matrice d'interactions ?",
+   "bonne": "La part de cases non observées",
+   "autres": [
+    "Le nombre d'utilisateurs",
+    "Le bruit des notes"
+   ]
+  },
+  {
+   "q": "Quelle approche souffre le plus d'un item totalement nouveau ?",
+   "bonne": "Le filtrage collaboratif",
+   "autres": [
+    "Le filtrage par contenu",
+    "Les règles par thème"
+   ]
+  },
+  {
+   "q": "Que mesure le nDCG@K ?",
+   "bonne": "La qualité de l'ordre du Top-K",
+   "autres": [
+    "La diversité de la liste",
+    "La latence"
+   ]
+  },
+  {
+   "q": "Dans MMR, diminuer λ favorise…",
+   "bonne": "La diversité",
+   "autres": [
+    "La pertinence",
+    "La popularité"
+   ]
+  },
+  {
+   "q": "SASRec exploite principalement…",
+   "bonne": "L'ordre des interactions",
+   "autres": [
+    "Le prix des items",
+    "L'âge des utilisateurs"
+   ]
+  },
+  {
+   "q": "Un split temporel strict sert à…",
+   "bonne": "Éviter d'utiliser le futur",
+   "autres": [
+    "Accélérer l'apprentissage",
+    "Équilibrer les classes"
+   ]
+  }
+ ],
+ "ml": [
+  {
+   "q": "Un modèle excellent en entraînement et mauvais en test est en…",
+   "bonne": "Surapprentissage",
+   "autres": [
+    "Sous-apprentissage",
+    "Convergence"
+   ]
+  },
+  {
+   "q": "La descente de gradient modifie les paramètres…",
+   "bonne": "Dans le sens opposé au gradient",
+   "autres": [
+    "Dans le sens du gradient",
+    "Au hasard"
+   ]
+  },
+  {
+   "q": "La classification est une tâche…",
+   "bonne": "Supervisée",
+   "autres": [
+    "Non supervisée",
+    "Sans données"
+   ]
+  },
+  {
+   "q": "Le jeu de validation sert à…",
+   "bonne": "Choisir les hyperparamètres",
+   "autres": [
+    "Mesurer le score final",
+    "Augmenter les données"
+   ]
+  },
+  {
+   "q": "Epsilon-greedy explore avec une probabilité…",
+   "bonne": "ε",
+   "autres": [
+    "1 − ε",
+    "0"
+   ]
+  },
+  {
+   "q": "La régularisation L2 pénalise…",
+   "bonne": "Les grands poids",
+   "autres": [
+    "Les petites données",
+    "Les classes rares"
+   ]
+  }
+ ],
+ "dl": [
+  {
+   "q": "À quoi sert la rétropropagation ?",
+   "bonne": "Calculer les gradients",
+   "autres": [
+    "Charger les données",
+    "Réduire la mémoire"
+   ]
+  },
+  {
+   "q": "La fonction ReLU vaut…",
+   "bonne": "max(0, x)",
+   "autres": [
+    "1/(1+x)",
+    "x²"
+   ]
+  },
+  {
+   "q": "Le mécanisme central des Transformers est…",
+   "bonne": "L'attention",
+   "autres": [
+    "La convolution",
+    "Le pooling"
+   ]
+  },
+  {
+   "q": "Le masque causal empêche de…",
+   "bonne": "Regarder les positions futures",
+   "autres": [
+    "Regarder les positions passées",
+    "Apprendre les biais"
+   ]
+  },
+  {
+   "q": "Une époque correspond à…",
+   "bonne": "Un passage complet sur les données",
+   "autres": [
+    "Un pas de gradient",
+    "Une couche du réseau"
+   ]
+  },
+  {
+   "q": "Adam combine le moment et…",
+   "bonne": "Un pas adaptatif par paramètre",
+   "autres": [
+    "Une recherche exhaustive",
+    "Un arbre de décision"
+   ]
+  }
+ ],
+ "nlp": [
+  {
+   "q": "Dans TF-IDF, un mot présent partout a un poids…",
+   "bonne": "Faible",
+   "autres": [
+    "Élevé",
+    "Négatif"
+   ]
+  },
+  {
+   "q": "BERT est préentraîné en…",
+   "bonne": "Prédisant des mots masqués",
+   "autres": [
+    "Traduisant des images",
+    "Classant des nœuds"
+   ]
+  },
+  {
+   "q": "Un token est…",
+   "bonne": "Une unité de texte traitée par le modèle",
+   "autres": [
+    "Une clé de chiffrement",
+    "Une couche du réseau"
+   ]
+  },
+  {
+   "q": "Le RAG réduit surtout…",
+   "bonne": "Les réponses non ancrées dans des sources",
+   "autres": [
+    "La taille des images",
+    "Le nombre de langues"
+   ]
+  },
+  {
+   "q": "Une « hallucination » de LLM est…",
+   "bonne": "Une affirmation plausible mais fausse",
+   "autres": [
+    "Une panne réseau",
+    "Un mot rare"
+   ]
+  },
+  {
+   "q": "La similarité cosinus compare…",
+   "bonne": "L'orientation de deux vecteurs",
+   "autres": [
+    "Leur longueur seulement",
+    "Leur date"
+   ]
+  }
+ ],
+ "blockchain": [
+  {
+   "q": "Que contient chaque bloc pour former la chaîne ?",
+   "bonne": "Le hachage du bloc précédent",
+   "autres": [
+    "Le mot de passe du mineur",
+    "La liste des pays"
+   ]
+  },
+  {
+   "q": "Le consensus sert à…",
+   "bonne": "S'accorder sur l'état du registre",
+   "autres": [
+    "Chiffrer les disques",
+    "Compresser les blocs"
+   ]
+  },
+  {
+   "q": "Un contrat intelligent est…",
+   "bonne": "Un programme exécuté sur la blockchain",
+   "autres": [
+    "Un contrat papier scanné",
+    "Un type de portefeuille"
+   ]
+  },
+  {
+   "q": "Une fonction de hachage cryptographique est…",
+   "bonne": "Difficile à inverser",
+   "autres": [
+    "Toujours réversible",
+    "Aléatoire à chaque appel"
+   ]
+  },
+  {
+   "q": "Pourquoi éviter d'écrire des données personnelles on-chain ?",
+   "bonne": "Elles deviennent quasi ineffaçables",
+   "autres": [
+    "Elles sont trop colorées",
+    "Elles accélèrent le réseau"
+   ]
+  },
+  {
+   "q": "Un arbre de Merkle permet de…",
+   "bonne": "Vérifier l'intégrité efficacement",
+   "autres": [
+    "Miner plus vite",
+    "Créer des comptes"
+   ]
+  }
+ ],
+ "la": [
+  {
+   "q": "Les learning analytics étudient…",
+   "bonne": "Les traces d'apprentissage",
+   "autres": [
+    "Les réseaux électriques",
+    "Le cours des actions"
+   ]
+  },
+  {
+   "q": "Cliquer 5 fois sur une ressource peut signifier…",
+   "bonne": "Une difficulté",
+   "autres": [
+    "Toujours un fort intérêt",
+    "Une erreur du serveur"
+   ]
+  },
+  {
+   "q": "Le d de Cohen mesure…",
+   "bonne": "La taille d'effet",
+   "autres": [
+    "La p-value",
+    "La variance seule"
+   ]
+  },
+  {
+   "q": "Dans un A/B test, la randomisation sert à…",
+   "bonne": "Rendre les groupes comparables",
+   "autres": [
+    "Gagner du temps",
+    "Augmenter la p-value"
+   ]
+  },
+  {
+   "q": "Le knowledge tracing estime…",
+   "bonne": "La maîtrise des compétences dans le temps",
+   "autres": [
+    "La vitesse de connexion",
+    "Le coût d'un cours"
+   ]
+  },
+  {
+   "q": "OULAD provient de…",
+   "bonne": "L'Open University",
+   "autres": [
+    "L'ENS de Meknès",
+    "Wikipedia"
+   ]
+  }
+ ],
+ "pedago": [
+  {
+   "q": "Au sommet de la taxonomie de Bloom révisée, on trouve…",
+   "bonne": "Créer",
+   "autres": [
+    "Mémoriser",
+    "Comprendre"
+   ]
+  },
+  {
+   "q": "Dans la classe inversée, la théorie se découvre…",
+   "bonne": "Avant la séance",
+   "autres": [
+    "Uniquement à l'examen",
+    "Jamais"
+   ]
+  },
+  {
+   "q": "La zone proximale de développement correspond à…",
+   "bonne": "Ce qu'on réussit avec une aide",
+   "autres": [
+    "Ce qu'on sait déjà faire",
+    "Ce qui est impossible"
+   ]
+  },
+  {
+   "q": "La répétition espacée améliore…",
+   "bonne": "La rétention à long terme",
+   "autres": [
+    "La vitesse de frappe",
+    "La taille du groupe"
+   ]
+  },
+  {
+   "q": "Une évaluation formative sert à…",
+   "bonne": "Guider l'apprentissage en cours",
+   "autres": [
+    "Certifier en fin de parcours",
+    "Classer les établissements"
+   ]
+  },
+  {
+   "q": "Un LMS est…",
+   "bonne": "Une plateforme de gestion de l'apprentissage",
+   "autres": [
+    "Un langage de programmation",
+    "Un modèle de langue"
+   ]
+  }
+ ],
+ "ethique": [
+  {
+   "q": "La loi marocaine 09-08 porte sur…",
+   "bonne": "La protection des données personnelles",
+   "autres": [
+    "Le droit d'auteur",
+    "Le commerce extérieur"
+   ]
+  },
+  {
+   "q": "En apprentissage fédéré, ce qui quitte l'appareil est…",
+   "bonne": "Une mise à jour du modèle",
+   "autres": [
+    "L'historique brut",
+    "Le mot de passe"
+   ]
+  },
+  {
+   "q": "Un petit ε en confidentialité différentielle signifie…",
+   "bonne": "Une protection plus forte",
+   "autres": [
+    "Une protection plus faible",
+    "Aucun bruit"
+   ]
+  },
+  {
+   "q": "Pseudonymiser, c'est…",
+   "bonne": "Remplacer l'identité par un identifiant",
+   "autres": [
+    "Supprimer toutes les données",
+    "Publier les données"
+   ]
+  },
+  {
+   "q": "L'égalité des chances compare…",
+   "bonne": "Le taux de vrais positifs entre groupes",
+   "autres": [
+    "La taille des groupes",
+    "Le prix des modèles"
+   ]
+  },
+  {
+   "q": "Une bulle de filtres apparaît quand…",
+   "bonne": "Le système ne montre que du similaire",
+   "autres": [
+    "Le réseau est lent",
+    "Le catalogue est trop diversifié"
+   ]
+  }
+ ]
+}

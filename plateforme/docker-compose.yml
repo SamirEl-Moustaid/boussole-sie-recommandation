@@ -1,0 +1,7 @@
+services:
+  terrain:
+    build: .
+    ports: ["8000:8000"]
+    environment: {MODE: terrain, MOT_DE_PASSE_ADMIN: "${MOT_DE_PASSE_ADMIN:?a definir}", CODE_PROMO: "${CODE_PROMO:-}"}
+    volumes: ["terrain:/data"]
+volumes: {terrain: {}}
