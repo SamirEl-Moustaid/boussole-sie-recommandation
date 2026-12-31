@@ -23,6 +23,7 @@ function accueil() {
    <li><b>Envoyé sans pseudonyme :</b> « une personne de TN a terminé la ressource X », à cinq minutes près.</li>
    <li><b>Vu un instant, jamais enregistré :</b> pour certaines listes, le serveur reçoit les ressources à écarter, répond, puis les oublie en une minute au plus.</li></ul>
    <p>Finalité : mini-projet du M2 SIE (ENS Meknès), encadré par le Pr. Abdelaaziz Hessane ; responsables : Samir El-Moustaid et Omar Mansouri. Deux versions des recommandations sont comparées ; vous êtes affecté(e) à l'une d'elles au hasard. Participation libre, sans effet sur votre note.</p>
+   <p>Hébergement : les données envoyées au serveur sont stockées hors du Maroc, en Europe de l'Ouest, chez l'hébergeur Railway (société américaine).</p>
    <p>Loi 09-08 : dans « Mes données », vous pouvez à tout moment consulter, réinitialiser ou supprimer vos données. Les événements envoyés sans pseudonyme ne peuvent pas être retrouvés, donc pas effacés un par un.</p>
    <label class="case"><input type="checkbox" id="ok" required><span>J'ai compris et j'accepte de participer. <span class="gris">(obligatoire)</span></span></label>
    <label class="case"><input type="checkbox" id="fed"><span>J'accepte aussi que mon appareil aide à améliorer le modèle commun, en envoyant une mise à jour numérique, bornée et bruitée, jamais mon historique. <span class="gris">(facultatif)</span></span></label></section>
