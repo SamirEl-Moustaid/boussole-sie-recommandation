@@ -97,7 +97,7 @@ def construire(pages, sortie):
     P("Module : *Technologie Blockchain et Systèmes de Recommandation*", "c", size=10).paragraph_format.space_after = Pt(0); P("Élément : *Systèmes de Recommandation pour l’Éducation*", "c", size=10)
     p = P("**RAPPORT DE MINI-PROJET**", "c", size=10, color=RGBColor(0x55, 0x60, 0x7A)); p.paragraph_format.space_before = Pt(56)
     P(f"**{TITRE}**", "c", size=20, color=ACC); P("*Piste 4 — Architecture hybride Switching : apprentissage fédéré (FedSeq) et inférence sur l’appareil*", "c", size=12).paragraph_format.space_after = Pt(34)
-    tableau(None, [["N° du groupe", TODO("n° du groupe")], ["Réalisé par (Binôme)", f"Samir EL-MOUSTAID — Cohorte : M2 – {TODO('TN ou TA')}"], ["", f"Omar MANSOURI — Cohorte : M2 – {TODO('TN ou TA')}"], ["Encadrant", "Pr. Abdelaaziz Hessane (ENS Meknès)"],
+    tableau(None, [["N° du groupe", "04"], ["Réalisé par (Binôme)", f"Samir EL-MOUSTAID — Cohorte : M2 – TA"], ["", f"Omar MANSOURI — Cohorte : M2 – TA"], ["Encadrant", "Pr. Abdelaaziz Hessane (ENS Meknès)"],
         ["Piste technologique", "Piste 4 — Vie privée par conception (Loi 09-08)"], ["Dataset(s) & Modèles", "OULAD (présentation 2014J) — Hybride Switching : FedSeq / popularité et profil déclaré, re-ranking MMR"], ["Lien du dépôt / Démo", "https://github.com/SamirEl-Moustaid/boussole-sie-recommandation — https://plateforme-production-c3bad9d4.up.railway.app"], ["Date de dépôt", "25 décembre 2026 (Soutenance : 26–27 décembre 2026)"]], [4.6, 9.8], size=11, entete=False, num=False)
     saut()
 

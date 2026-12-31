@@ -5,3 +5,4 @@ donnees/*.pkl
 donnees/*.npz
 donnees/terrain_export/*.csv
 plateforme/donnees/
+Suivi_Avancement*.xlsx
