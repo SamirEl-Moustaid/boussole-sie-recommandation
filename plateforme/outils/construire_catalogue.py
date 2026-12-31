@@ -10,7 +10,7 @@ THEMES = {"recsys": "Systèmes de recommandation", "ml": "Apprentissage automati
 C = {
 "recsys": [
  ("Système de recommandation : vue d'ensemble", "Définitions, filtrage collaboratif, filtrage par contenu et approches hybrides.", "fr", 1, 15, "article", W+"Système_de_recommandation", "recommandation filtrage collaboratif contenu hybride introduction"),
- ("نظام التوصية", "مقدمة بالعربية حول أنظمة التوصية وأنواعها.", "ar", 1, 10, "article", AR("نظام توصية"), "recommandation filtrage introduction hybride"),
+ ("نظام التوصية", "مقدمة بالعربية حول أنظمة التوصية وأنواعها.", "ar", 1, 10, "article", AR("نظام التوصية"), "recommandation filtrage introduction hybride"),
  ("Recommendation Systems course (Google)", "Candidate generation, scoring and re-ranking, with exercises.", "en", 2, 60, "cours", "https://developers.google.com/machine-learning/recommendation", "recommandation candidats reranking embeddings cours"),
  ("Matrix factorization", "Latent factors, SVD-like models and implicit feedback.", "en", 2, 20, "article", E+"Matrix_factorization_(recommender_systems)", "recommandation factorisation matrice svd facteurs latents"),
  ("Neural Collaborative Filtering", "Remplacer le produit scalaire par un réseau de neurones : l'article fondateur de NCF.", "en", 3, 45, "article scientifique", A+"1708.05031", "recommandation ncf neurones embeddings implicite"),
