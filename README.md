@@ -3,6 +3,8 @@ Samir El-Moustaid & Omar Mansouri, M2 SIE, ENS Meknès. Encadrant : Pr. Abdelaaz
 
 Recommandation éducative hybride (*Switching*) : apprentissage fédéré, inférence dans le navigateur, historique jamais centralisé.
 
+**En ligne :** https://plateforme-production-c3bad9d4.up.railway.app (administration : `/admin`)
+
 | Livrable | Emplacement |
 |---|---|
 | Notebooks exécutés | `notebooks/01…05.ipynb` (sources éditables dans `notebooks/src/`) |
@@ -36,6 +38,8 @@ Sous Windows (PowerShell) : `$env:MOT_DE_PASSE_ADMIN="choisir"; $env:CODE_PROMO=
    Avec Railway : *New Project > Deploy from GitHub repo*, puis dans le service : *Root Directory* = `/plateforme`, variables `MODE=terrain`, `MOT_DE_PASSE_ADMIN`, `CODE_PROMO` et `PORT=8000`, un volume monté sur `/data`, une seule réplique, *Healthcheck Path* = `/sante`, puis *Networking > Generate Domain* (port 8000).
 3. **Garder un stockage persistant** (`/data`) et **un seul processus** : le tampon fédéré et le cache sont en mémoire.
 4. Diffuser le lien et le code aux deux cohortes ; suivre l'objectif (20 à 30 étudiants, 150 à 250 interactions) dans le tableau de bord.
+
+Mettre à jour l'instance Railway actuelle, depuis la racine du projet : `npx @railway/cli login`, `npx @railway/cli link`, puis `npx @railway/cli up`. Le volume `/data` conserve les données.
 
 ## 3. Reporter les résultats réels
 1. Tableau de bord, bas de page : télécharger les 5 CSV dans `donnees/terrain_export/`.
