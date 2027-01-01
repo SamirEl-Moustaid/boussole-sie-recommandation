@@ -39,6 +39,19 @@ pd.DataFrame(res.get("ab", {})).T
 # %%
 if ok:
     q = T["requete"]; l = q[q.route.str.endswith("/recommend/{user_id}")].ms
-    res["ops"] = dict(p50=float(l.quantile(.5)), p95=float(l.quantile(.95)), n=len(l), erreurs=float((q.statut >= 500).mean()))
+    res["ops"] = dict(p50=float(l.quantile(.5)), p95=float(l.quantile(.95)), n=len(l), erreurs=float((q.statut >= 500).mean()), requetes=int((q.route != "/sante").sum()))
     if "rang" in T: res["ndcg"] = {m: float(np.where(T["rang"][m] <= 10, 1/np.log2(T["rang"][m]+1), 0).mean()) for m in ("popularite", "cbf", "fedseq", "hybride")}; res["n_rangs"] = len(T["rang"])
+# %% [markdown]
+# ## 4. Biais d'exposition, équité TN/TA et branches réellement servies
+# L'évaluation en ligne ne porte que sur des ressources que l'étudiant a vues : elle avantage le modèle qui a construit sa liste. On la ventile donc par groupe. Effectifs très faibles : lecture descriptive uniquement.
+# %%
+if ok and {"rang", "liste"} <= set(T):
+    r, L = T["rang"], T["liste"]; nd = lambda v: float(np.where(v <= 10, 1/np.log2(v+1), 0).mean())
+    res["biais"] = {g: dict(n=len(x), popularite=nd(x.popularite), hybride=nd(x.hybride)) for g, x in r.groupby("groupe")}
+    a = c[c.expositions > 0]; res["equite"] = {co: dict(n=int((a.cohorte == co).sum()), completion=float((a.completions_reco/a.expositions)[a.cohorte == co].mean()), hr=float((r.hybride[r.cohorte == co] <= 10).mean()), n_rangs=int((r.cohorte == co).sum())) for co in ("TN", "TA")}
+    B = L[L.groupe == "B"]; res["listes_B"] = dict(total=len(B), appareil=int((B.lieu == "appareil").sum()))
+    res["couverture"] = {g: float(x.item.nunique()/64) for g, x in e[e.type == "exposition"].groupby("groupe")}
+    res["contributions"] = int(((q.route == "/federated/update/{user_id}") & (q.statut == 200)).sum())
+    print(json.dumps({k: res[k] for k in ("biais", "equite", "listes_B", "couverture", "contributions")}, indent=1))
+# %%
 json.dump(res, open(SORTIE, "w"), indent=1, default=float); res if ok else "En attente des données de terrain."
